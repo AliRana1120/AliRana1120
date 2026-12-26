@@ -1,35 +1,60 @@
-# Muhammad Ali Rana
-
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend+Developer;Machine+Learning+Enthusiast;Always+Building%2C+Always+Learning" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Backend+Developer;Machine+Learning+Enthusiast;Building+Things+That+Matter" alt="Typing Introduction" />
 
-  **Software Engineer · Backend Developer**
+<h1 align="center">
+  𝑴𝒖𝒉𝒂𝒎𝒎𝒂𝒅 𝑨𝒍𝒊 𝑹𝒂𝒏𝒂
+</h1>
 
-  Lahore, Pakistan
+### Software Engineer · Backend Developer
 
-  [![GitHub](https://img.shields.io/badge/GitHub-AliRana1120-181717?style=for-the-badge&logo=github)](https://github.com/AliRana1120)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-ali-rana-975571356?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-  [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadalirana40702@gmail.com)
+Lahore, Pakistan
+
+<p>
+  Building reliable software, exploring intelligent systems,
+  and turning ideas into practical solutions.
+</p>
+
+<br/>
+
+<a href="https://github.com/AliRana1120">
+  <img src="https://img.shields.io/badge/Explore_GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/muhammad-ali-rana-975571356/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:muhammadalirana40702@gmail.com">
+  <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=AliRana1120&style=flat-square&color=58A6FF&label=PROFILE+VISITORS" />
 
 </div>
 
 ---
 
-## `whoami` — About Me
+## 01 — About Me
 
-I'm a Software Engineer interested in building reliable backend systems, developing practical applications, and exploring the possibilities of Machine Learning.
+**Curious by nature. Engineer by choice.**
 
-I enjoy working with different programming languages, understanding how systems operate behind the scenes, and turning ideas into functional software.
+I'm a Software Engineer passionate about backend development, software architecture, and intelligent applications.
 
-- Developing my skills in **Backend Engineering and API Development**.
-- Exploring **Machine Learning and Deep Learning**.
-- Working with databases, system design, and software development tools.
-- Learning by building projects and solving real-world problems.
+I enjoy understanding how things work behind the scenes — designing APIs, working with databases, solving programming challenges, and exploring how Machine Learning can solve real-world problems.
+
+My approach is simple: understand the problem, build a practical solution, and continuously improve it.
+
+**Currently exploring**
+
+- Backend Engineering & REST API Development
+- Machine Learning & Deep Learning
+- Database Management & System Design
+- Automation & Intelligent Applications
 
 ---
 
-## `tech_stack` — Technologies & Tools
+## 02 — Technical Arsenal
 
 <div align="center">
 
@@ -41,15 +66,15 @@ I enjoy working with different programming languages, understanding how systems 
 
 <img src="https://skillicons.dev/icons?i=django,dotnet&theme=dark" />
 
-### Databases & Platforms
+### Databases & Cloud Platforms
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&theme=dark" />
 
-### Machine Learning & AI
+### Machine Learning & Deep Learning
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,keras&theme=dark" />
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="Scikit-learn" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="48" alt="Keras" />
 
 ### Automation & Workflow
 
@@ -57,56 +82,108 @@ I enjoy working with different programming languages, understanding how systems 
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode&theme=dark" />
 
 </div>
 
-**Additional Technologies & Interests**
+---
 
-`ASP.NET Core` · `Django REST Framework` · `Machine Learning` · `Deep Learning` · `n8n`
+## 03 — What I Work On
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### Backend Engineering
+
+Designing application logic, developing APIs, managing databases, and building scalable backend systems.
+
+</td>
+<td width="50%" valign="top">
+
+### Machine Learning
+
+Exploring predictive models, neural networks, deep learning architectures, and practical AI applications.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Systems & Programming
+
+Working with algorithms, data structures, operating systems, and fundamental programming concepts.
+
+</td>
+<td width="50%" valign="top">
+
+### Automation
+
+Exploring workflow automation, integrations, and tools that simplify repetitive processes.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## `github_activity` — GitHub Analytics
+## 04 — GitHub Analytics
 
 <div align="center">
 
-### GitHub Overview
+<a href="https://github.com/AliRana1120">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AliRana1120&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api?username=AliRana1120&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRana1120&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="49%" alt="Top Languages" />
+<a href="https://github.com/AliRana1120">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliRana1120&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
+</a>
+
+<br/>
+
+<a href="https://git.io/streak-stats">
+<img width="75%" src="https://streak-stats.demolab.com?user=AliRana1120&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak" />
+</a>
+
+</div>
+
+---
+
+## 05 — Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/AliRana1120/AliRana1120/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 06 — Let's Connect
+
+<div align="center">
+
+### Have an interesting idea or opportunity?
+
+I'm always interested in connecting with developers, exploring new technologies, and discussing interesting projects.
+
+<br/>
+
+<a href="mailto:muhammadalirana40702@gmail.com">
+  <img src="https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/muhammad-ali-rana-975571356/">
+  <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/AliRana1120">
+  <img src="https://img.shields.io/badge/Explore_My_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <br/><br/>
 
-### Contribution Streak
-
-<img src="https://streak-stats.demolab.com?user=AliRana1120&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub Streak" />
-
-<br/><br/>
-
-### Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AliRana1120&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-
-</div>
-
----
-
-## `contributions` — Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AliRana1120/AliRana1120/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-<div align="center">
-
-### Building. Learning. Improving.
+**Building. Learning. Improving.**
 
 *One commit at a time.*
 
