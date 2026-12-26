@@ -67,24 +67,6 @@ I enjoy working with different programming languages, understanding how systems 
 
 
 
-## `featured_work` — Projects
-
-### Diabetic Retinopathy Detection
-
-**Machine Learning · Deep Learning · CNN**
-
-A collaborative machine learning project focused on detecting diabetic retinopathy from retinal images.
-
-- Exploring CNN architecture for image classification.
-- Working on image preprocessing and model development.
-- Collaborating through Git and GitHub.
-
-<div align="left">
-
-[![Repository](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/AliRana1120/Diabetic-Retinopathy-Machine-Learning-Project)
-
-</div>
-
 ---
 
 ## `github_activity` — GitHub Analytics
